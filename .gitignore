@@ -1,0 +1,6 @@
+.venv/
+.DS_Store
+.claude/
+__pycache__/
+*.pyc
+gif_subscribe_transparent.gif
